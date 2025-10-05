@@ -1,0 +1,94 @@
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.csprojResolveAssemblyReference.cache
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Properties.Resources.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Login.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.csproj.GenerateResource.Cache
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\Stock Monitoring System.exe.config
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\Stock Monitoring System.exe
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\Stock Monitoring System.pdb
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\BarcodeLib.Barcode.WinForms.dll
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\Bunifu_UI_v1.4.dll
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\MySql.Data.dll
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\OnBarcode.Barcode.WinForms.dll
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\MySql.Data.xml
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.exe
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.pdb
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Create_First_User.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Error_Msg.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Forgot_Password.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_System_Lock.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Main_Menu.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_New_Item.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Stocks.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Add_Item.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Logs.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Splash_Screen.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Move_Stocks.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Edit_Account.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Manage_User_Profiles.resources
+C:\Users\ANTONETTE\documents\visual studio 2017\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Register.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\Stock Monitoring System.exe.config
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\Stock Monitoring System.exe
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\Stock Monitoring System.pdb
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\Bunifu_UI_v1.4.dll
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\MySqlBackup.dll
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\bin\Debug\OnBarcode.Barcode.WinForms.dll
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.csprojResolveAssemblyReference.cache
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Properties.Resources.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Backup_and_Restore.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Edit_Account.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Logs.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Manage_User_Profiles.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Purchase_Order.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Purchase_Request.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Setup.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Move_Stocks.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_View_Items.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Board_Menu.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Create_First_User.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Error_Msg.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Forgot_Password.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Login.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Main_Menu.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Other_Menu.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Reports.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Register.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Splash_Screen.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_System_Lock.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Test_Connection.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.csproj.GenerateResource.Cache
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.exe
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.pdb
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Inspection.resources
+C:\Users\ANTONETTE\Documents\Visual Studio 2010\Projects\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Disposal_Report.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\bin\Debug\Stock Monitoring System.exe.config
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\bin\Debug\Stock Monitoring System.exe
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\bin\Debug\Stock Monitoring System.pdb
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\bin\Debug\MySqlBackup.dll
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.csprojResolveAssemblyReference.cache
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Properties.Resources.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Backup_and_Restore.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Disposal_Report.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Edit_Account.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Inspection.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Logs.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Manage_User_Profiles.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Purchase_Order.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Purchase_Request.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Setup.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_Move_Stocks.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.UserControl_View_Items.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Board_Menu.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Create_First_User.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Error_Msg.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Forgot_Password.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Login.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Main_Menu.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Other_Menu.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Reports.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Register.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Splash_Screen.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_System_Lock.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock_Monitoring_System.Window_Test_Connection.resources
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.csproj.GenerateResource.Cache
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.exe
+C:\Users\Acer\Desktop\Stock Monitoring System\Stock Monitoring System\obj\Debug\Stock Monitoring System.pdb

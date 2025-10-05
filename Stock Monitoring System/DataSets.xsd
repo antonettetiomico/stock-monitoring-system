@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet-Purchase_Order" targetNamespace="http://tempuri.org/DataSet-Purchase Order.xsd" xmlns:mstns="http://tempuri.org/DataSet-Purchase Order.xsd" xmlns="http://tempuri.org/DataSet-Purchase Order.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet-Purchase_Order" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msdata:EnforceConstraints="False" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="_DataSet_Purchase_Order" msprop:Generator_UserDSName="DataSet-Purchase_Order">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="purchaseOrder" msprop:Generator_TableClassName="purchaseOrderDataTable" msprop:Generator_TableVarName="tablepurchaseOrder" msprop:Generator_TablePropName="purchaseOrder" msprop:Generator_RowDeletingName="purchaseOrderRowDeleting" msprop:Generator_RowChangingName="purchaseOrderRowChanging" msprop:Generator_RowEvHandlerName="purchaseOrderRowChangeEventHandler" msprop:Generator_RowDeletedName="purchaseOrderRowDeleted" msprop:Generator_UserTableName="purchaseOrder" msprop:Generator_RowChangedName="purchaseOrderRowChanged" msprop:Generator_RowEvArgName="purchaseOrderRowChangeEvent" msprop:Generator_RowClassName="purchaseOrderRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Item_x0020_No" msprop:Generator_ColumnVarNameInTable="columnItem_No" msprop:Generator_ColumnPropNameInRow="Item_No" msprop:Generator_ColumnPropNameInTable="Item_NoColumn" msprop:Generator_UserColumnName="Item No" type="xs:string" />
+              <xs:element name="Unit" msprop:Generator_ColumnVarNameInTable="columnUnit" msprop:Generator_ColumnPropNameInRow="Unit" msprop:Generator_ColumnPropNameInTable="UnitColumn" msprop:Generator_UserColumnName="Unit" type="xs:string" minOccurs="0" />
+              <xs:element name="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_UserColumnName="Quantity" type="xs:string" minOccurs="0" />
+              <xs:element name="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_UserColumnName="Description" type="xs:string" minOccurs="0" />
+              <xs:element name="Unit_x0020_Cost" msprop:Generator_ColumnVarNameInTable="columnUnit_Cost" msprop:Generator_ColumnPropNameInRow="Unit_Cost" msprop:Generator_ColumnPropNameInTable="Unit_CostColumn" msprop:Generator_UserColumnName="Unit Cost" type="xs:double" minOccurs="0" />
+              <xs:element name="Amount" msprop:Generator_ColumnVarNameInTable="columnAmount" msprop:Generator_ColumnPropNameInRow="Amount" msprop:Generator_ColumnPropNameInTable="AmountColumn" msprop:Generator_UserColumnName="Amount" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="purchaseRequest" msprop:Generator_TableClassName="purchaseRequestDataTable" msprop:Generator_TableVarName="tablepurchaseRequest" msprop:Generator_RowChangedName="purchaseRequestRowChanged" msprop:Generator_TablePropName="purchaseRequest" msprop:Generator_RowDeletingName="purchaseRequestRowDeleting" msprop:Generator_RowChangingName="purchaseRequestRowChanging" msprop:Generator_RowEvHandlerName="purchaseRequestRowChangeEventHandler" msprop:Generator_RowDeletedName="purchaseRequestRowDeleted" msprop:Generator_RowClassName="purchaseRequestRow" msprop:Generator_UserTableName="purchaseRequest" msprop:Generator_RowEvArgName="purchaseRequestRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Item_x0020_No" msprop:Generator_ColumnVarNameInTable="columnItem_No" msprop:Generator_ColumnPropNameInRow="Item_No" msprop:Generator_ColumnPropNameInTable="Item_NoColumn" msprop:Generator_UserColumnName="Item No" type="xs:string" minOccurs="0" />
+              <xs:element name="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_UserColumnName="Quantity" type="xs:string" minOccurs="0" />
+              <xs:element name="Unit" msprop:Generator_ColumnVarNameInTable="columnUnit" msprop:Generator_ColumnPropNameInRow="Unit" msprop:Generator_ColumnPropNameInTable="UnitColumn" msprop:Generator_UserColumnName="Unit" type="xs:string" minOccurs="0" />
+              <xs:element name="Item_x0020_Description" msprop:Generator_ColumnVarNameInTable="columnItem_Description" msprop:Generator_ColumnPropNameInRow="Item_Description" msprop:Generator_ColumnPropNameInTable="Item_DescriptionColumn" msprop:Generator_UserColumnName="Item Description" type="xs:string" minOccurs="0" />
+              <xs:element name="Estimated_x0020_Unit_x0020_Cost" msprop:Generator_ColumnVarNameInTable="columnEstimated_Unit_Cost" msprop:Generator_ColumnPropNameInRow="Estimated_Unit_Cost" msprop:Generator_ColumnPropNameInTable="Estimated_Unit_CostColumn" msprop:Generator_UserColumnName="Estimated Unit Cost" type="xs:double" minOccurs="0" />
+              <xs:element name="Estimated_x0020_Cost" msprop:Generator_ColumnVarNameInTable="columnEstimated_Cost" msprop:Generator_ColumnPropNameInRow="Estimated_Cost" msprop:Generator_ColumnPropNameInTable="Estimated_CostColumn" msprop:Generator_UserColumnName="Estimated Cost" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="quotationRequest" msprop:Generator_TableClassName="quotationRequestDataTable" msprop:Generator_TableVarName="tablequotationRequest" msprop:Generator_TablePropName="quotationRequest" msprop:Generator_RowDeletingName="quotationRequestRowDeleting" msprop:Generator_RowChangingName="quotationRequestRowChanging" msprop:Generator_RowEvHandlerName="quotationRequestRowChangeEventHandler" msprop:Generator_RowDeletedName="quotationRequestRowDeleted" msprop:Generator_UserTableName="quotationRequest" msprop:Generator_RowChangedName="quotationRequestRowChanged" msprop:Generator_RowEvArgName="quotationRequestRowChangeEvent" msprop:Generator_RowClassName="quotationRequestRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_UserColumnName="Quantity" type="xs:string" minOccurs="0" />
+              <xs:element name="Unit" msprop:Generator_ColumnVarNameInTable="columnUnit" msprop:Generator_ColumnPropNameInRow="Unit" msprop:Generator_ColumnPropNameInTable="UnitColumn" msprop:Generator_UserColumnName="Unit" type="xs:string" minOccurs="0" />
+              <xs:element name="Articles_x0020_and_x0020_Description" msprop:Generator_ColumnVarNameInTable="columnArticles_and_Description" msprop:Generator_ColumnPropNameInRow="Articles_and_Description" msprop:Generator_ColumnPropNameInTable="Articles_and_DescriptionColumn" msprop:Generator_UserColumnName="Articles and Description" type="xs:string" minOccurs="0" />
+              <xs:element name="Unit_x0020_Cost" msprop:Generator_ColumnVarNameInTable="columnUnit_Cost" msprop:Generator_ColumnPropNameInRow="Unit_Cost" msprop:Generator_ColumnPropNameInTable="Unit_CostColumn" msprop:Generator_UserColumnName="Unit Cost" type="xs:string" minOccurs="0" />
+              <xs:element name="Total" msprop:Generator_ColumnVarNameInTable="columnTotal" msprop:Generator_ColumnPropNameInRow="Total" msprop:Generator_ColumnPropNameInTable="TotalColumn" msprop:Generator_UserColumnName="Total" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="inspectionAndAcceptance" msprop:Generator_TableClassName="inspectionAndAcceptanceDataTable" msprop:Generator_TableVarName="tableinspectionAndAcceptance" msprop:Generator_TablePropName="inspectionAndAcceptance" msprop:Generator_RowDeletingName="inspectionAndAcceptanceRowDeleting" msprop:Generator_RowChangingName="inspectionAndAcceptanceRowChanging" msprop:Generator_RowEvHandlerName="inspectionAndAcceptanceRowChangeEventHandler" msprop:Generator_RowDeletedName="inspectionAndAcceptanceRowDeleted" msprop:Generator_UserTableName="inspectionAndAcceptance" msprop:Generator_RowChangedName="inspectionAndAcceptanceRowChanged" msprop:Generator_RowEvArgName="inspectionAndAcceptanceRowChangeEvent" msprop:Generator_RowClassName="inspectionAndAcceptanceRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Item_x0020_No" msprop:Generator_ColumnVarNameInTable="columnItem_No" msprop:Generator_ColumnPropNameInRow="Item_No" msprop:Generator_ColumnPropNameInTable="Item_NoColumn" msprop:Generator_UserColumnName="Item No" type="xs:string" minOccurs="0" />
+              <xs:element name="Unit" msprop:Generator_ColumnVarNameInTable="columnUnit" msprop:Generator_ColumnPropNameInRow="Unit" msprop:Generator_ColumnPropNameInTable="UnitColumn" msprop:Generator_UserColumnName="Unit" type="xs:string" minOccurs="0" />
+              <xs:element name="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_UserColumnName="Description" type="xs:string" minOccurs="0" />
+              <xs:element name="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_UserColumnName="Quantity" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="barcodes" msprop:Generator_TableClassName="barcodesDataTable" msprop:Generator_TableVarName="tablebarcodes" msprop:Generator_TablePropName="barcodes" msprop:Generator_RowDeletingName="barcodesRowDeleting" msprop:Generator_RowChangingName="barcodesRowChanging" msprop:Generator_RowEvHandlerName="barcodesRowChangeEventHandler" msprop:Generator_RowDeletedName="barcodesRowDeleted" msprop:Generator_UserTableName="barcodes" msprop:Generator_RowChangedName="barcodesRowChanged" msprop:Generator_RowEvArgName="barcodesRowChangeEvent" msprop:Generator_RowClassName="barcodesRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Item_x0020_ID" msprop:Generator_ColumnVarNameInTable="columnItem_ID" msprop:Generator_ColumnPropNameInRow="Item_ID" msprop:Generator_ColumnPropNameInTable="Item_IDColumn" msprop:Generator_UserColumnName="Item ID" type="xs:string" minOccurs="0" />
+              <xs:element name="Item_x0020_Name" msprop:Generator_ColumnVarNameInTable="columnItem_Name" msprop:Generator_ColumnPropNameInRow="Item_Name" msprop:Generator_ColumnPropNameInTable="Item_NameColumn" msprop:Generator_UserColumnName="Item Name" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:purchaseOrder" />
+      <xs:field xpath="mstns:Item_x0020_No" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

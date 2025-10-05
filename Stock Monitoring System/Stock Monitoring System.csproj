@@ -1,0 +1,756 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3469953E-CB90-43CB-B28E-8998AADC9557}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Stock_Monitoring_System</RootNamespace>
+    <AssemblyName>Stock Monitoring System</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bunifu_UI_v1.4">
+      <HintPath>..\..\..\..\..\..\..\Tonette\Utilities\Tonette\Bunifu_UI_v1.4.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="KeepAutomation.Barcode.Crystal">
+      <HintPath>..\..\..\..\..\Desktop\Stock Monitoring System\KeepAutomation.Barcode.Crystal.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="MySql.Data, Version=6.9.9.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="MySqlBackup, Version=2.0.9.2, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySqlBackup.NET.2.0.9.5\lib\net40\MySqlBackup.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="OnBarcode.Barcode.WinForms">
+      <HintPath>..\..\..\..\..\Downloads\OnBarcode.BarcodeGenerator.WinForms\OnBarcode.Barcode.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AppSetting.cs" />
+    <Compile Include="Report-Barcodes.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Report-Barcodes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report-Damaged Items.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Report-Damaged Items.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report-Inspection.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Report-Inspection.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report-Items Received.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Report-Items Received.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report-Purchase Order.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Report-Purchase Order.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSets.cs">
+      <DependentUpon>DataSets.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSets.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSets.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report-Purchase Request.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Report-Purchase Request.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report-Acceptance.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Report-Acceptance.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="SqlHelper.cs" />
+    <Compile Include="UserControl-Backup and Restore.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Backup and Restore.Designer.cs">
+      <DependentUpon>UserControl-Backup and Restore.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-Disposal Report.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Disposal Report.Designer.cs">
+      <DependentUpon>UserControl-Disposal Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-Edit Account.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Edit Account.Designer.cs">
+      <DependentUpon>UserControl-Edit Account.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-Inspection.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Inspection.Designer.cs">
+      <DependentUpon>UserControl-Inspection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-Logs.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Logs.Designer.cs">
+      <DependentUpon>UserControl-Logs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-Manage User Profiles.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Manage User Profiles.Designer.cs">
+      <DependentUpon>UserControl-Manage User Profiles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-Purchase Order.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Purchase Order.Designer.cs">
+      <DependentUpon>UserControl-Purchase Order.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-Purchase Request.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Purchase Request.Designer.cs">
+      <DependentUpon>UserControl-Purchase Request.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-Setup.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Setup.Designer.cs">
+      <DependentUpon>UserControl-Setup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-Move Stocks.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-Move Stocks.Designer.cs">
+      <DependentUpon>UserControl-Move Stocks.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl-View Items.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl-View Items.Designer.cs">
+      <DependentUpon>UserControl-View Items.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Board Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Board Menu.Designer.cs">
+      <DependentUpon>Window-Board Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Create First User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Create First User.Designer.cs">
+      <DependentUpon>Window-Create First User.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Error Msg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Error Msg.Designer.cs">
+      <DependentUpon>Window-Error Msg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Forgot Password.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Forgot Password.Designer.cs">
+      <DependentUpon>Window-Forgot Password.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Login.Designer.cs">
+      <DependentUpon>Window-Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Main Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Main Menu.Designer.cs">
+      <DependentUpon>Window-Main Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Other Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Other Menu.Designer.cs">
+      <DependentUpon>Window-Other Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Reports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Reports.Designer.cs">
+      <DependentUpon>Window-Reports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Register.Designer.cs">
+      <DependentUpon>Window-Register.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Splash Screen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Splash Screen.Designer.cs">
+      <DependentUpon>Window-Splash Screen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-System Lock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-System Lock.Designer.cs">
+      <DependentUpon>Window-System Lock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Window-Test Connection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Window-Test Connection.Designer.cs">
+      <DependentUpon>Window-Test Connection.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Report-Barcodes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Report-Barcodes.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report-Damaged Items.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Report-Damaged Items.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report-Inspection.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Report-Inspection.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report-Items Received.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Report-Items Received.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report-Purchase Order.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Report-Purchase Order.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Report-Purchase Request.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Report-Purchase Request.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report-Acceptance.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Report-Acceptance.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Backup and Restore.resx">
+      <DependentUpon>UserControl-Backup and Restore.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Disposal Report.resx">
+      <DependentUpon>UserControl-Disposal Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Edit Account.resx">
+      <DependentUpon>UserControl-Edit Account.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Inspection.resx">
+      <DependentUpon>UserControl-Inspection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Logs.resx">
+      <DependentUpon>UserControl-Logs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Manage User Profiles.resx">
+      <DependentUpon>UserControl-Manage User Profiles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Purchase Order.resx">
+      <DependentUpon>UserControl-Purchase Order.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Purchase Request.resx">
+      <DependentUpon>UserControl-Purchase Request.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Setup.resx">
+      <DependentUpon>UserControl-Setup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-Move Stocks.resx">
+      <DependentUpon>UserControl-Move Stocks.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl-View Items.resx">
+      <DependentUpon>UserControl-View Items.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Board Menu.resx">
+      <DependentUpon>Window-Board Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Create First User.resx">
+      <DependentUpon>Window-Create First User.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Error Msg.resx">
+      <DependentUpon>Window-Error Msg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Forgot Password.resx">
+      <DependentUpon>Window-Forgot Password.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Login.resx">
+      <DependentUpon>Window-Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Main Menu.resx">
+      <DependentUpon>Window-Main Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Other Menu.resx">
+      <DependentUpon>Window-Other Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Reports.resx">
+      <DependentUpon>Window-Reports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Register.resx">
+      <DependentUpon>Window-Register.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Splash Screen.resx">
+      <DependentUpon>Window-Splash Screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-System Lock.resx">
+      <DependentUpon>Window-System Lock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Window-Test Connection.resx">
+      <DependentUpon>Window-Test Connection.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="DataSets.xsc">
+      <DependentUpon>DataSets.xsd</DependentUpon>
+    </None>
+    <None Include="DataSets.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSets.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSets.xss">
+      <DependentUpon>DataSets.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Login Bg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SM Logo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Stock Monitoring Logo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add Item_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add User Male_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Barcode Scanner_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cancel Light_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cancel_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circled User Female _96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circled User Male Black_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circled User Male White_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circled User Male_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Conference Foreground Selected_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete Thick_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete Thin_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Details_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit File_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit User Male_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Futures_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gender Neutral User_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gender Neutral User_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gender_Neutral_User_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gender_Neutral_User_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HomeBlack_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HomeWhite_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\List_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Login_Rounded_Right_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Login_Rounded_Right_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Menu Black_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Menu White_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Menu_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Microsoft Excel_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Minus Dark_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Minus Light_80px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Minus Math Thick_100px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Minus Math Thin_100px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Move Stock_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ok Light_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ok_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Page Overview 2_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Plus Dark_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Plus Light_80px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pricing Structure_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Print_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Municipal Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add List_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Online.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Document_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Box_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Home_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Modifier.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Modifier_96.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Purchase Order_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Purchase Order_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Connection Status Off_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Connection Status On_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Create_User_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Create_User_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Error_64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Lock_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Lock_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logs_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Item_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Print_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Print_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Print_64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Receipt_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Receipt_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Remove User Male_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Scan Stock_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Service Mark_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Service_Mark_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Service_Mark_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Settings_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Settings_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Settings_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Shutdown Light_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Shutdown_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Stocks_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Workstation_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Workstation_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Product_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Lock Black_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User Black_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Canvass_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Inspection_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Order_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Request_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BNW Municipal Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Splash Screen.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Info_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Paste_96x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Instructions.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Backup and Restore.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Inspection and Acceptance_96x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Connection_96x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\View_96x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pending_Accounts_96x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pending_Requests_96x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\High Importance_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Procurement_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Disposal_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Check_100px.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
